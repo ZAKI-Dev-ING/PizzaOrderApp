@@ -17,17 +17,16 @@ namespace PizzaOrderApp
             InitializeComponent();
         }
 
-     
-
-        private void StartedPizza_Load(object sender, EventArgs e)
+        private void button1_Click(object sender, EventArgs e)
         {
-
+            //Form frm = new Form2();
+            //    //frm.Show();
         }
 
-        private void button1_Click_1(object sender, EventArgs e)
-        {
-            Form frm = new Form2();
-            frm.Show();
-        }
+
+
+
+
+       
     }
 }

@@ -54,7 +54,7 @@
             this.button1.TabIndex = 2;
             this.button1.Text = "Get Started";
             this.button1.UseVisualStyleBackColor = false;
-            this.button1.Click += new System.EventHandler(this.button1_Click_1);
+            this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
             // StartedPizza
             // 
@@ -66,7 +66,6 @@
             this.Controls.Add(this.pictureBox1);
             this.Name = "StartedPizza";
             this.Text = "Started Pizza";
-            this.Load += new System.EventHandler(this.StartedPizza_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
 
