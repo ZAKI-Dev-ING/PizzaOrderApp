@@ -19,14 +19,16 @@ namespace PizzaOrderApp
 
         private void button1_Click(object sender, EventArgs e)
         {
-            //Form frm = new Form2();
-            //    //frm.Show();
+            this.Hide();
+            Form frm = new PizzaOrder();
+            frm.ShowDialog();
+            this.Close();
         }
 
 
 
 
 
-       
+
     }
 }

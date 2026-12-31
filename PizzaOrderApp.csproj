@@ -46,6 +46,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="PizzaOrder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PizzaOrder.Designer.cs">
+      <DependentUpon>PizzaOrder.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="StartedPizza.cs">
@@ -54,6 +60,9 @@
     <Compile Include="StartedPizza.Designer.cs">
       <DependentUpon>StartedPizza.cs</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="PizzaOrder.resx">
+      <DependentUpon>PizzaOrder.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
